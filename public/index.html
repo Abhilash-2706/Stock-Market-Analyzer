@@ -1,0 +1,281 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0"
+    >
+
+    <title>Stock Market Analyzer</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+</head>
+
+<body>
+
+    <!-- SIDEBAR -->
+
+    <div class="sidebar">
+
+        <h2>📈 StockAI</h2>
+
+        <ul>
+
+            <li class="active">
+                Dashboard
+            </li>
+
+            <li>
+                Markets
+            </li>
+
+            <li>
+                Portfolio
+            </li>
+
+            <li>
+                Trending
+            </li>
+
+            <li>
+                News
+            </li>
+
+            <li>
+                Analytics
+            </li>
+
+        </ul>
+
+    </div>
+
+    <!-- MAIN -->
+
+    <div class="main">
+
+        <!-- TICKER -->
+
+        <div class="ticker">
+
+            <marquee>
+
+                📈 AAPL +1.4%
+                &nbsp;&nbsp;&nbsp;
+
+                📈 TSLA +2.1%
+                &nbsp;&nbsp;&nbsp;
+
+                📉 AMZN -0.8%
+                &nbsp;&nbsp;&nbsp;
+
+                📈 GOOGL +1.6%
+                &nbsp;&nbsp;&nbsp;
+
+                📈 MSFT +2.3%
+
+            </marquee>
+
+        </div>
+
+        <!-- TOPBAR -->
+
+        <div class="topbar">
+
+            <div>
+
+                <h1>
+                    Smart Stock Market Analyzer
+                </h1>
+
+                <p class="subtitle">
+
+                    Real-time market insights
+                    using ADA algorithms
+
+                </p>
+
+            </div>
+
+            <div class="market-status">
+
+                🟢 Market Open
+
+            </div>
+
+        </div>
+
+        <!-- SEARCH -->
+
+        <div class="search-section">
+
+            <input
+                type="text"
+                id="searchInput"
+                placeholder="Search stocks..."
+            >
+
+            <button onclick="searchStock()">
+                Search
+            </button>
+
+            <button onclick="sortStocks()">
+                Sort Price
+            </button>
+
+        </div>
+
+        <!-- STOCK CARDS -->
+
+        <div
+            class="stock-container"
+            id="stockContainer"
+        ></div>
+
+        <!-- CHART -->
+
+        <div class="chart-card">
+
+            <div class="chart-header">
+
+                <h2>
+                    📊 Live Market Chart
+                </h2>
+
+                <div class="live-badge">
+
+                    LIVE
+
+                </div>
+
+            </div>
+
+            <canvas id="stockChart"></canvas>
+
+        </div>
+
+        <!-- EXTRA CONTENT -->
+
+        <div class="extra-sections">
+
+            <!-- MARKETS -->
+
+            <div class="algorithm-card">
+
+                <h2>🌎 Markets</h2>
+
+                <div class="algo-item">
+                    NIFTY 50 → +1.2%
+                </div>
+
+                <div class="algo-item">
+                    NASDAQ → +2.3%
+                </div>
+
+                <div class="algo-item">
+                    SENSEX → +0.9%
+                </div>
+
+            </div>
+
+            <!-- PORTFOLIO -->
+
+            <div class="algorithm-card">
+
+                <h2>💼 Portfolio</h2>
+
+                <div class="algo-item">
+                    Total Investment → $50,000
+                </div>
+
+                <div class="algo-item">
+                    Total Profit → +$8,200
+                </div>
+
+                <div class="algo-item">
+                    Best Performing Stock → Microsoft
+                </div>
+
+            </div>
+
+            <!-- TRENDING -->
+
+            <div class="algorithm-card">
+
+                <h2>
+                    🔥 Trending Stocks
+                </h2>
+
+                <div class="algo-item">
+                    Tesla → +25%
+                </div>
+
+                <div class="algo-item">
+                    Microsoft → +30%
+                </div>
+
+                <div class="algo-item">
+                    Apple → +14%
+                </div>
+
+            </div>
+
+            <!-- NEWS -->
+
+            <div class="algorithm-card">
+
+                <h2>
+                    📰 Market News
+                </h2>
+
+                <div class="algo-item">
+                    Tesla stock surges after EV growth
+                </div>
+
+                <div class="algo-item">
+                    Apple announces AI expansion
+                </div>
+
+                <div class="algo-item">
+                    NASDAQ hits new high
+                </div>
+
+            </div>
+
+            <!-- ANALYTICS -->
+
+            <div class="algorithm-card">
+
+                <h2>
+                    📊 Analytics
+                </h2>
+
+                <div class="algo-item">
+                    Top Gainer → Microsoft
+                </div>
+
+                <div class="algo-item">
+                    Lowest Risk → Amazon
+                </div>
+
+                <div class="algo-item">
+                    Best ROI → Tesla
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+<script src="app.js"></script>
+
+</body>
+
+</html>
